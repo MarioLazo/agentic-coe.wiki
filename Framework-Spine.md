@@ -1,9 +1,15 @@
 # The framework spine
 
-Nine frameworks, each with one job. They exist because something went wrong in
-a way the existing vocabulary could not name.
+*Nine frameworks. Each has one job.*
+
+They exist because something went wrong in a way the existing vocabulary could
+not name.
+
+<br>
 
 ---
+
+<br>
 
 ## Sequenced by where they apply
 
@@ -18,6 +24,12 @@ a way the existing vocabulary could not name.
 | **Scale** | Where are we as an organisation? | **Agent Factory Maturity Model** |
 
 ---
+
+<br>
+
+---
+
+<br>
 
 ## The two that carry most of the weight
 
@@ -43,6 +55,12 @@ It needs a specific operational answer before architecture work begins.
 
 ---
 
+<br>
+
+---
+
+<br>
+
 ## Three Proofs, and how it relates to BXT
 
 Every initiative must demonstrate three things:
@@ -63,6 +81,12 @@ nobody on the client side can operate or remediate it at 2am.
 > synonyms.
 
 ---
+
+<br>
+
+---
+
+<br>
 
 ## Two frameworks that share a rung ladder
 
