@@ -29,9 +29,6 @@ It is an **operating model** problem, and it is the one nobody assigns an
 owner.
 
 <br>
-
----
-
 <br>
 
 ## The question that finds it early
@@ -48,9 +45,6 @@ The most dangerous response is a confident, fast one from a team that has never
 considered it.
 
 <br>
-
----
-
 <br>
 
 ## Where the material comes from
@@ -71,9 +65,6 @@ than how to build them.
 **Failure modes transfer. Success stories mostly do not.**
 
 <br>
-
----
-
 <br>
 
 ## The spine
@@ -101,9 +92,6 @@ never build. It is where the Three Drifts live.
 [**The full spine →**](Framework-Spine)
 
 <br>
-
----
-
 <br>
 
 ## What is published and usable today
@@ -132,9 +120,6 @@ Tools are published when they are finished and field-tested.
 **Never as placeholders.**
 
 <br>
-
----
-
 <br>
 
 ## Unevenly deep, deliberately
@@ -151,9 +136,6 @@ Pages carry a last-reviewed date and a confidence score.
 *Trust them accordingly.*
 
 <br>
-
----
-
 <br>
 
 ## The practitioner side
@@ -169,9 +151,6 @@ Two companion courses answer *how does a practitioner build one that survives.*
 [**Agent Reliability Engineering**](https://github.com/MarioLazo/agent-reliability) · *Part 2, The 3pm Test*
 
 <br>
-
----
-
 <br>
 
 <sub>By <a href="https://github.com/MarioLazo">Mario Lazo</a>. Co-author of

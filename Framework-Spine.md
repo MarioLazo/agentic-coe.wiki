@@ -23,12 +23,10 @@ not name.
 | **Operate** | Is it still working? | **The Three Drifts** |
 | **Scale** | Where are we as an organisation? | **Agent Factory Maturity Model** |
 
----
-
+<br>
 <br>
 
----
-
+<br>
 <br>
 
 ## The two that carry most of the weight
@@ -53,12 +51,10 @@ but Wrong**: high operational confidence in a system solving the wrong problem.
 
 It needs a specific operational answer before architecture work begins.
 
----
-
+<br>
 <br>
 
----
-
+<br>
 <br>
 
 ## Three Proofs, and how it relates to BXT
@@ -80,12 +76,10 @@ nobody on the client side can operate or remediate it at 2am.
 > Trust is the outcome; Competence is what earns it. They are companions, not
 > synonyms.
 
----
-
+<br>
 <br>
 
----
-
+<br>
 <br>
 
 ## Two frameworks that share a rung ladder
@@ -108,6 +102,7 @@ never see.
 job is while it runs, and the asymmetry is the point: **autonomy transfers down
 that ladder and responsibility does not.**
 
----
+<br>
+<br>
 
 <sub>[Back to Home](Home)</sub>

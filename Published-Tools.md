@@ -23,9 +23,6 @@ The field people skip is **"what it explicitly does NOT do."** That boundary is
 the one that gets tested first.
 
 <br>
-
----
-
 <br>
 
 ## 2 · Pre-Flight Checklist
@@ -40,9 +37,6 @@ Gates are checked, not claimed. A README asserting something exists is not
 evidence that it does.
 
 <br>
-
----
-
 <br>
 
 ## 3 · BXT Scorecard
@@ -55,9 +49,6 @@ funding goes to what can actually ship.
 *Use it in portfolio and roadmap planning.*
 
 <br>
-
----
-
 <br>
 
 ## 4 · RAG Smell Test
@@ -69,9 +60,6 @@ Fast diagnostic for whether a retrieval system is actually working.
 *Use it when reviewing someone else's build.*
 
 <br>
-
----
-
 <br>
 
 ## 5 · Danger Zones Checklist
@@ -83,9 +71,6 @@ The failure modes worth checking before they find you.
 *Use it in design review.*
 
 <br>
-
----
-
 <br>
 
 ## 6 · MCP Catalog
@@ -101,9 +86,6 @@ Blast radius, not popularity. Anyone can host an MCP server, which makes a
 third-party tool response untrusted input.
 
 <br>
-
----
-
 <br>
 
 ## 7 · Skills Catalog
@@ -116,9 +98,6 @@ evaluate whether one actually helped.
 *Use it when choosing how your agents work.*
 
 <br>
-
----
-
 <br>
 
 ## The publishing rule
@@ -132,9 +111,6 @@ Never as placeholders, and never as a roadmap item with a checkbox.
 If something is thin, the page says so and carries a confidence score.
 
 <br>
-
----
-
 <br>
 
 <sub><a href="Home">Back to Home</a></sub>

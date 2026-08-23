@@ -19,9 +19,6 @@ Then it does not scale, and the post-mortem blames the model.
 The model was rarely the problem.
 
 <br>
-
----
-
 <br>
 
 ## What actually happened, in order
@@ -47,9 +44,6 @@ Not because the value was absent, but because nobody could put a number on it
 against a baseline.
 
 <br>
-
----
-
 <br>
 
 ## The uncomfortable part
@@ -69,9 +63,6 @@ Not a review board. Not a standards committee.
 **The function that owns the questions nobody else is paid to ask.**
 
 <br>
-
----
-
 <br>
 
 <sub><a href="Home">Back to Home</a> · <a href="Framework-Spine">The framework spine</a></sub>
