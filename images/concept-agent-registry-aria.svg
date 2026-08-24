@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 460" width="940" height="460" role="img" aria-label="A boundary drawn down the middle. On the left, agents with a registry entry receive an API key and are visible. On the right, agents without one are blocked by the gateway and are the shadow estate. The rule is no registry entry, no API key.">
+  <defs><style>
+    .paper{fill:#F4EFE4}
+    .ink{fill:#23201B;font-family:Georgia,'Times New Roman',serif}
+    .pencil{fill:#8A8377;font-family:Georgia,serif;font-style:italic}
+    .red{fill:#C0392B;font-family:Georgia,serif;font-style:italic}
+    .green{fill:#2E7D4F;font-family:Georgia,serif}
+    .s-grid{stroke:#DCD5C6;fill:none;stroke-width:1}
+    .s-red{stroke:#C0392B;fill:none;stroke-width:2.4;stroke-linecap:round}
+    .s-green{stroke:#2E7D4F;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-amber{stroke:#C87F0A;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-blue{stroke:#2C5F8A;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-ink{stroke:#23201B;fill:none;stroke-width:1.6;stroke-linecap:round}
+  </style></defs>
+  <rect class="paper" width="940" height="460"/>
+  <path class="s-grid" d="M14 15 Q470 11 926 16 Q929 230 925 445 Q470 449 15 444 Q11 230 14 15"/>
+  <text class="ink" x="48" y="56" font-size="25" font-weight="bold">No registry entry, no API key</text>
+  <text class="pencil" x="48" y="83" font-size="15">The registry is not a spreadsheet somebody maintains. It is enforced at the gateway.</text>
+  <text class="ink" x="96" y="132" font-size="14">IN THE REGISTRY</text>
+  <text class="ink" x="560" y="132" font-size="14">NOT IN IT</text>
+  <path class="s-green" d="M96 167 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="172" font-size="14.5">has an owner who is a person</text>
+  <path class="s-green" d="M96 201 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="206" font-size="14.5">has a risk tier, assigned not claimed</text>
+  <path class="s-green" d="M96 235 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="240" font-size="14.5">has a review date that can go stale</text>
+  <path class="s-green" d="M96 269 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="274" font-size="14.5">can be sorted by risk after an incident</text>
+  <path class="s-green" d="M96 303 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="308" font-size="14.5">counts in the denominator</text>
+  <path class="s-red" d="M560 158 l18 18 M578 158 l-18 18"/>
+  <text class="ink" x="590" y="172" font-size="14.5">nobody can say it exists</text>
+  <path class="s-red" d="M560 192 l18 18 M578 192 l-18 18"/>
+  <text class="ink" x="590" y="206" font-size="14.5">no owner to call</text>
+  <path class="s-red" d="M560 226 l18 18 M578 226 l-18 18"/>
+  <text class="ink" x="590" y="240" font-size="14.5">no tier, so no governance</text>
+  <path class="s-red" d="M560 260 l18 18 M578 260 l-18 18"/>
+  <text class="ink" x="590" y="274" font-size="14.5">invisible in every count</text>
+  <path class="s-red" d="M560 294 l18 18 M578 294 l-18 18"/>
+  <text class="ink" x="590" y="308" font-size="14.5">still holds credentials</text>
+  <path class="s-red" d="M520 120 Q526 250 520 386"/>
+  <text class="red" x="520" y="410" font-size="15" text-anchor="middle">the gateway</text>
+  <text class="pencil" x="96" y="432" font-size="13">a registry that is not enforced is an inventory, and an inventory decays the day it is written.</text>
+</svg>

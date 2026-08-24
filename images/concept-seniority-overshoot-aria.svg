@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 500" width="940" height="500" role="img" aria-label="Two agents both described as level three. The first has governance designed for level three and is marked correct. The second has governance designed for level one, and the gap between what it does and what governs it is marked in red as seniority overshoot.">
+  <defs><style>
+    .paper{fill:#F4EFE4}
+    .ink{fill:#23201B;font-family:Georgia,'Times New Roman',serif}
+    .pencil{fill:#8A8377;font-family:Georgia,serif;font-style:italic}
+    .red{fill:#C0392B;font-family:Georgia,serif;font-style:italic}
+    .green{fill:#2E7D4F;font-family:Georgia,serif}
+    .s-grid{stroke:#DCD5C6;fill:none;stroke-width:1}
+    .s-red{stroke:#C0392B;fill:none;stroke-width:2.4;stroke-linecap:round}
+    .s-green{stroke:#2E7D4F;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-amber{stroke:#C87F0A;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-blue{stroke:#2C5F8A;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-ink{stroke:#23201B;fill:none;stroke-width:1.6;stroke-linecap:round}
+  </style></defs>
+  <rect class="paper" width="940" height="500"/>
+  <path class="s-grid" d="M14 15 Q470 11 926 16 Q929 250 925 485 Q470 489 15 484 Q11 250 14 15"/>
+  <text class="ink" x="48" y="56" font-size="25" font-weight="bold">Both of these are called “level 3”</text>
+  <text class="pencil" x="48" y="83" font-size="15">The level describes what the system does. It does not describe what governs it.</text>
+  <text class="ink" x="96" y="124" font-size="14">SYSTEM A</text>
+  <text class="ink" x="530" y="124" font-size="14">SYSTEM B</text>
+  <text class="ink" x="96" y="150" font-size="15">Acts inside a policy envelope</text>
+  <text class="ink" x="530" y="150" font-size="15">Acts inside a policy envelope</text>
+  <text class="ink" x="96" y="182" font-size="15">Exceptions escalate</text>
+  <text class="ink" x="530" y="182" font-size="15">Exceptions escalate</text>
+  <text class="ink" x="96" y="214" font-size="15">No per-transaction approval</text>
+  <text class="ink" x="530" y="214" font-size="15">No per-transaction approval</text>
+  <text class="ink" x="96" y="268" font-size="14">governed by</text>
+  <text class="ink" x="530" y="268" font-size="14">governed by</text>
+  <path class="s-green" d="M96 295 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="300" font-size="14.5">policy envelope, written and tested</text>
+  <path class="s-green" d="M96 325 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="330" font-size="14.5">escalation triggers, defined</text>
+  <path class="s-green" d="M96 355 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="360" font-size="14.5">full decision trail</text>
+  <path class="s-green" d="M96 385 l8 9 l15 -19"/>
+  <text class="ink" x="126" y="390" font-size="14.5">drift detection</text>
+  <path class="s-red" d="M530 286 l18 18 M548 286 l-18 18"/>
+  <text class="ink" x="560" y="300" font-size="14.5">a human reviews some of it</text>
+  <path class="s-red" d="M530 316 l18 18 M548 316 l-18 18"/>
+  <text class="ink" x="560" y="330" font-size="14.5">nothing else</text>
+  <path class="s-red" d="M530 348 Q536 380 530 410" stroke-dasharray="9 7"/>
+  <text class="red" x="560" y="374" font-size="15">two levels of governance</text>
+  <text class="red" x="560" y="396" font-size="15">that were never designed</text>
+  <path class="s-green" d="M96 430 l8 9 l15 -19"/>
+  <text class="green" x="126" y="435" font-size="15">governance matches the level</text>
+  <text class="red" x="560" y="437" font-size="16" font-style="normal">Seniority overshoot</text>
+  <text class="pencil" x="96" y="474" font-size="13">the question that finds it: if this acts wrongly on its own, what detects it, reverses it, and explains why?</text>
+</svg>

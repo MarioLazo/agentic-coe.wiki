@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 520" width="940" height="520" role="img" aria-label="Seven stages listed in order with the question each answers: Select, Diagnose, Classify, Build, Ship, Operate, Scale. A dashed red line returns from Operate back to Diagnose, labelled as the loop most programmes never build.">
+  <defs><style>
+    .paper{fill:#F4EFE4}
+    .ink{fill:#23201B;font-family:Georgia,'Times New Roman',serif}
+    .pencil{fill:#8A8377;font-family:Georgia,serif;font-style:italic}
+    .red{fill:#C0392B;font-family:Georgia,serif;font-style:italic}
+    .green{fill:#2E7D4F;font-family:Georgia,serif}
+    .s-grid{stroke:#DCD5C6;fill:none;stroke-width:1}
+    .s-red{stroke:#C0392B;fill:none;stroke-width:2.4;stroke-linecap:round}
+    .s-green{stroke:#2E7D4F;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-amber{stroke:#C87F0A;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-blue{stroke:#2C5F8A;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-ink{stroke:#23201B;fill:none;stroke-width:1.6;stroke-linecap:round}
+  </style></defs>
+  <rect class="paper" width="940" height="520"/>
+  <path class="s-grid" d="M14 15 Q470 11 926 16 Q929 260 925 505 Q470 509 15 504 Q11 260 14 15"/>
+  <text class="ink" x="48" y="56" font-size="25" font-weight="bold">Seven questions, in the order you meet them</text>
+  <text class="pencil" x="48" y="83" font-size="15">Each stage is one question. The frameworks exist to answer them, not the other way round.</text>
+  <text class="ink" x="150" y="158" font-size="17" font-weight="bold">Select</text>
+  <text class="ink" x="300" y="158" font-size="15">which use cases deserve funding?</text>
+  <text class="ink" x="150" y="204" font-size="17" font-weight="bold">Diagnose</text>
+  <text class="ink" x="300" y="204" font-size="15">are we solving the right problem?</text>
+  <text class="ink" x="150" y="250" font-size="17" font-weight="bold">Classify</text>
+  <text class="ink" x="300" y="250" font-size="15">what are we actually building?</text>
+  <text class="ink" x="150" y="296" font-size="17" font-weight="bold">Build</text>
+  <text class="ink" x="300" y="296" font-size="15">how does it get assembled?</text>
+  <text class="ink" x="150" y="342" font-size="17" font-weight="bold">Ship</text>
+  <text class="ink" x="300" y="342" font-size="15">is it ready?</text>
+  <text class="ink" x="150" y="388" font-size="17" font-weight="bold">Operate</text>
+  <text class="ink" x="300" y="388" font-size="15">is it still working?</text>
+  <text class="ink" x="150" y="434" font-size="17" font-weight="bold">Scale</text>
+  <text class="ink" x="300" y="434" font-size="15">where are we as an organisation?</text>
+  <path class="s-red" d="M126 383 Q86 296 126 199" stroke-dasharray="9 7"/>
+  <text class="red" x="96" y="290" font-size="14" text-anchor="middle" transform="rotate(-90 96 290)">drift</text>
+  <text class="red" x="150" y="490" font-size="14">the dashed line is the one most programmes never build. it is where the three drifts live.</text>
+</svg>

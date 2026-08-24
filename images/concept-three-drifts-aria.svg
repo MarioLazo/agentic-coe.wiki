@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 470" width="940" height="470" role="img" aria-label="Three kinds of drift listed with what each does to an accuracy test. Model drift and data drift both make accuracy fall and are caught. Behavioural drift leaves accuracy green, and is marked in red as the one an accuracy test cannot see. Its tell is a rate.">
+  <defs><style>
+    .paper{fill:#F4EFE4}
+    .ink{fill:#23201B;font-family:Georgia,'Times New Roman',serif}
+    .pencil{fill:#8A8377;font-family:Georgia,serif;font-style:italic}
+    .red{fill:#C0392B;font-family:Georgia,serif;font-style:italic}
+    .green{fill:#2E7D4F;font-family:Georgia,serif}
+    .s-grid{stroke:#DCD5C6;fill:none;stroke-width:1}
+    .s-red{stroke:#C0392B;fill:none;stroke-width:2.4;stroke-linecap:round}
+    .s-green{stroke:#2E7D4F;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-amber{stroke:#C87F0A;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-blue{stroke:#2C5F8A;fill:none;stroke-width:2.2;stroke-linecap:round}
+    .s-ink{stroke:#23201B;fill:none;stroke-width:1.6;stroke-linecap:round}
+  </style></defs>
+  <rect class="paper" width="940" height="470"/>
+  <path class="s-grid" d="M14 15 Q470 11 926 16 Q929 235 925 455 Q470 459 15 454 Q11 235 14 15"/>
+  <text class="ink" x="48" y="56" font-size="25" font-weight="bold">Two of these show up on your accuracy test</text>
+  <text class="pencil" x="48" y="83" font-size="15">The third one leaves it green, which is why it is the one that reaches production.</text>
+  <text class="ink" x="300" y="128" font-size="13">what your test shows</text>
+  <text class="ink" x="600" y="128" font-size="13">what actually catches it</text>
+  <text class="ink" x="96" y="178" font-size="17" font-weight="bold">Model drift</text>
+  <text class="pencil" x="96" y="198" font-size="13">the provider changed the weights</text>
+  <path class="s-green" d="M300 173 l8 9 l15 -19"/>
+  <text class="ink" x="330" y="178" font-size="14.5">accuracy falls</text>
+  <text class="ink" x="600" y="178" font-size="14.5">a fixed golden set, re-run</text>
+  <text class="ink" x="96" y="256" font-size="17" font-weight="bold">Data drift</text>
+  <text class="pencil" x="96" y="276" font-size="13">the world the agent reads moved</text>
+  <path class="s-green" d="M300 251 l8 9 l15 -19"/>
+  <text class="ink" x="330" y="256" font-size="14.5">accuracy falls</text>
+  <text class="ink" x="600" y="256" font-size="14.5">freshness checks on every source</text>
+  <text class="ink" x="96" y="334" font-size="17" font-weight="bold">Behavioural drift</text>
+  <text class="pencil" x="96" y="354" font-size="13">the distribution of its actions moved</text>
+  <path class="s-red" d="M300 320 l18 18 M318 320 l-18 18"/>
+  <text class="red" x="330" y="334" font-size="14.5" font-style="normal">accuracy stays green</text>
+  <text class="ink" x="600" y="334" font-size="14.5">a rate monitor on its own actions</text>
+  <path class="s-red" d="M328 342 Q450 347 596 342"/>
+  <text class="red" x="96" y="424" font-size="14">every individual call it made was a call it was built to make. the tell is a rate, not an error.</text>
+</svg>
