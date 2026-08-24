@@ -37,6 +37,7 @@
 - [Glossary](Glossary)
 - [The Evidence Standard](The-Evidence-Standard)
 - [What Is Not Verified](What-Is-Not-Verified)
+- [Corrections](Corrections)
 - [Reading List](Reading-List)
 
 ---

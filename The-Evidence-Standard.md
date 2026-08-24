@@ -212,11 +212,16 @@ it, here is what happened* teaches them how to read the rest.
 
 <br>
 
-**Two corrections already sit behind these pages.** A framework quote that
-had been smoothed into a cleaner sentence than the transcript actually
-contained, and a canonical definition that contradicted itself two screens
-further down its own file. Both were found by checking rather than by
-reading.
+**Every correction this repository has had to make is on one page:
+[Corrections](Corrections).** A spine that named nine frameworks and defined
+three. A front page that advertised five tools where two other pages said
+seven. A template placeholder that shipped, unfilled, inside a public clone
+command.
+
+<br>
+
+**None of those were found by a reader.** All of them were found by
+checking, which is the argument for checking.
 
 <br>
 <br>

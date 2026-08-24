@@ -195,7 +195,8 @@ thinner, and the pages say which.
 Where a page is thin, it says so.
 
 *[How the evidence here is judged →](The-Evidence-Standard)* ·
-*[What is not verified →](What-Is-Not-Verified)*
+*[What is not verified →](What-Is-Not-Verified)* ·
+*[Corrections →](Corrections)*
 
 <br>
 <br>
