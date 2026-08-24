@@ -2,10 +2,6 @@
 
 *Do not hold a workshop. Walk the floor.*
 
-> **Last reviewed 2026-08. Confidence: medium-high.** The score is a
-> heuristic, not a model: its value is the argument it forces, not the
-> number it produces.
-
 <br>
 
 ---
@@ -196,32 +192,6 @@ conflated.
 **Running BXT without ever running the opportunity score means scoring a
 list somebody guessed.** The Select stage of the spine needs both: one
 produces the list, the other chooses from it.
-
-<br>
-<br>
-
-## What is not verified
-
-**The formula is a heuristic, not a model.** Multiplying two ordinal scores
-and dividing by a third is not measurement. It is a structured way to make a
-judgement comparable across candidates, and its value is the argument it
-forces, not the number it produces.
-
-<br>
-
-**The threshold is a convention.** Calibrate it against work you already
-know before using it on work you do not.
-
-<br>
-
-**The Empathy claim is an observation from practice**, not a measured
-effect. That people are more forthcoming about work they resent is reported
-and reasonable; it has not been tested here.
-
-<br>
-
-**The worked example is constructed** to show the method, not drawn from an
-engagement.
 
 <br>
 <br>

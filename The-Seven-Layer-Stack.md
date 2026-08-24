@@ -2,10 +2,6 @@
 
 *Named in the README since launch. Defined here for the first time.*
 
-> **Last reviewed 2026-08. Confidence: medium.** The seven layers come from
-> practice, not from a standard. No industry body has ratified this ordering
-> and the boundaries are judgements.
-
 <br>
 
 ---
@@ -149,32 +145,6 @@ them. That is where the estimate went.
 
 **The stack is not a build order. It is a list of the things that get
 skipped.**
-
-<br>
-<br>
-
-## What is not verified
-
-**The seven names come from practice, not from a standard.** No industry
-body has ratified this stack and nothing about it is normative. Other
-credible cuts exist, and several of them merge Cognition into Orchestration.
-
-**The numbering direction is a choice made on this page.** Counting from the
-user is conventional and it is not the only option. Anything citing "Layer
-N" from a source older than 2026-08-24 may be counting the other way.
-
-**The claim that grounding is the developed layer is a statement about this
-repository, not about the field.** It reflects where the published work
-happens to be, which is a function of what the author has spent six years
-on.
-
-**The five-part expansion of Grounding comes from the same working
-material** and its boundaries are soft. Retrieval and Injection blur in most
-real systems, and the split is useful for diagnosis rather than exact.
-
-**Layer 7 being a layer at all is a presentational decision, not an
-architectural one.** It is argued for above and reasonable people place it
-as a plane instead.
 
 <br>
 <br>

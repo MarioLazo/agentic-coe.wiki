@@ -3,10 +3,6 @@
 *Programmes die in one of two places: before they start, or after the
 pilot.*
 
-> **Last reviewed 2026-08. Confidence: high.** The gate structure has been
-> run repeatedly. Every duration and threshold is a calibratable range
-> rather than a finding.
-
 <br>
 
 ---
@@ -232,34 +228,6 @@ finance before this gate closes.
 
 **All four are organisational failures wearing technical clothes**, and all
 four are cheaper to prevent than to diagnose.
-
-<br>
-<br>
-
-## What is not verified
-
-**The durations are the source's ranges and they are calibratable.**
-Two-to-four, four-to-eight, six-to-twelve weeks are starting shapes. A gate
-that always takes the maximum is telling you something about scope, not
-about the gate.
-
-<br>
-
-**The hundred-case golden dataset is a convention, not a statistical
-claim.** The right number depends on how varied the work is. The rule that
-survives is who builds it.
-
-<br>
-
-**The four failure modes are drawn from practice and are stated as recurring
-patterns**, not as a ranked or measured list. No claim is made about their
-relative frequency.
-
-<br>
-
-**Every threshold on this page is deliberately unstated.** Accuracy bars,
-tolerance bands and canary percentages depend on volume and risk tier. Set
-them locally, before the run.
 
 <br>
 <br>

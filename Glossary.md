@@ -2,11 +2,6 @@
 
 *The vocabulary, in one place, so no other page has to redefine it.*
 
-> **Last reviewed 2026-08. Confidence: high on the definitions in current
-> use**, which are the ones with a linked page. This is a working
-> vocabulary, not a ratified standard, and two entries are corrections
-> rather than transcriptions.
-
 <br>
 
 ---
@@ -21,8 +16,7 @@ three of them.
 
 <br>
 
-**Where this glossary and a page disagree, the page wins** and this file is
-the bug.
+**Where this glossary and a page disagree, the page wins.**
 
 <br>
 <br>
@@ -261,13 +255,10 @@ to the API gap. See [The agent registry](The-Agent-Registry).
 Value** (does it matter), **Proof of Competence** (can we run it, and fix it
 when it breaks).
 
-> ⚠️ **Corrected, not carried.** An earlier working glossary rendered the
-> third proof as **Credibility**, and an earlier draft elsewhere used
-> **Concept → Value → Scale**. Both are drafting artifacts. **Competence is
-> canonical**, attested in four independent sources, and the difference is
-> substantive: credibility asks whether experts trust it, competence asks
-> whether *this organisation* can operate and remediate it. See [The
-> framework spine](Framework-Spine#bxt-and-the-three-proofs).
+> **Competence, not credibility.** The distinction is substantive:
+> credibility asks whether experts trust it, competence asks whether *this
+> organisation* can operate and remediate it. See [The framework
+> spine](Framework-Spine#bxt-and-the-three-proofs).
 
 **Trust ladder** · Four rungs of earned autonomy for one specific agent. See
 [NORTH and the trust ladder](NORTH-And-The-Trust-Ladder).
@@ -292,27 +283,6 @@ leading to over-reach.
 **Wild west** · Stage one of adoption: high enthusiasm, low governance,
 shadow AI, no standard patterns. See [Why programs
 stall](Why-Programs-Stall).
-
-<br>
-<br>
-
-## What is not verified
-
-**This is a working vocabulary, not a standard.** Nobody outside this
-practice has ratified these definitions, and several terms have competing
-meanings elsewhere in the industry.
-
-<br>
-
-**Two entries were corrected against their source rather than transcribed**,
-and both are flagged where they appear. Carrying a definition this repo has
-already ruled against would have reintroduced the drift the ruling fixed.
-
-<br>
-
-**The source glossary's examples were written for one vertical throughout.**
-They are generalised here, which loses some vividness and gains
-transferability.
 
 <br>
 <br>

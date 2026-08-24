@@ -3,10 +3,6 @@
 *Deploying an agent to do rule-based lookup is hiring a neurosurgeon to take
 your blood pressure.*
 
-> **Last reviewed 2026-08. Confidence: medium-high.** The three gates are in
-> current use. The setup-time bands are calibratable and the
-> split-the-process recommendation is the author's own.
-
 <br>
 
 ---
@@ -155,34 +151,6 @@ taken.
 before classifying it means committing a budget shaped like automation to a
 problem shaped like an agent, and the overrun is discovered at gate 3 of the
 proof model rather than in the first conversation.
-
-<br>
-<br>
-
-## What is not verified
-
-**The three gates are a decision aid, not a classifier.** They make the
-reasoning explicit and comparable across candidates. They do not settle
-genuinely ambiguous cases, and the split-the-process move above is a
-recommendation from practice rather than a measured result.
-
-<br>
-
-**The setup-time bands are the source's and they are calibratable.** They
-depend on integration surface and on how much of the platform already
-exists. A second agent on an established platform is not the same project as
-the first one.
-
-<br>
-
-**The determinism axis is a heuristic.** It is useful because it is fast,
-and its speed is exactly why it should not be the only check on a
-consequential decision.
-
-<br>
-
-**Both example rows are constructed** to show the placement logic, not drawn
-from engagements.
 
 <br>
 <br>

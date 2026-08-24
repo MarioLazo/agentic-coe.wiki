@@ -2,10 +2,6 @@
 
 *Five silent killers of adoption. None of them are in the code.*
 
-> **Last reviewed 2026-08. Confidence: medium.** The five dimensions and the
-> ladder are a design. The scorecard bands are a policy, not a statistically
-> meaningful boundary.
-
 <br>
 
 ---
@@ -292,33 +288,6 @@ the recovered hours went, not just how many there were.
 
 **The measure of a working centre of excellence is not how many agents it
 deployed. It is how many people moved to better work.**
-
-<br>
-<br>
-
-## What is not verified
-
-**NORTH is a diagnostic frame, not a validated instrument.** The five
-dimensions were derived from observed adoption failures. No study
-establishes that a score of nineteen predicts anything, and the three bands
-are judgement calls presented as thresholds.
-
-**The scoring bands have no evidence behind the specific numbers.** Twenty
-is not a statistically meaningful boundary. What is defensible is the
-ordering: a programme scoring low on Ownership fails differently and earlier
-than one scoring low on Habits.
-
-**The four-rung ladder is a policy design, not a finding.** The promotion
-criteria in the source name specific durations and thresholds. Those are
-deliberately stated as bands here, because the right duration depends on
-volume, and thirty days at low volume proves nothing.
-
-**The rung direction is a ruling, not a consensus.** The opposite convention
-exists in credible sources. This page states which one it uses and why.
-
-**The claim that over-reliance is a larger risk than resistance is an
-observation, not a measurement.** It is reported from practice and it is the
-kind of claim that would need longitudinal data to establish properly.
 
 <br>
 <br>

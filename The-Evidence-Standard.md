@@ -45,9 +45,14 @@ rather than as a finding.
 <br>
 
 **Everything on these pages that fails the rule is either dropped or
-labelled**, and the labelling is deliberately visible: every page carries a
-*what is not verified* section, and it is not a disclaimer. It is the part
-that tells you which sentences to lean on.
+recorded.** A figure that could not be re-derived from a named source is not
+on these pages, and what every page rests on, page by page, is set out in
+**[what is not verified](What-Is-Not-Verified)**.
+
+<br>
+
+That is one page rather than a footer on twenty-five, because a caveat
+repeated on every page stops being read on the second one.
 
 <br>
 <br>
@@ -55,10 +60,6 @@ that tells you which sentences to lean on.
 ## Phase 1 · The wilderness test
 
 **Most AI fails because it was demonstrated against a sanitised mirage.**
-
-> **Last reviewed 2026-08. Confidence: high.** This page describes the
-> filter actually applied to the pages published here. It is applied
-> unevenly to older material in the repository, and it says so.
 
 <br>
 
@@ -242,26 +243,6 @@ page by page.
 **What it buys is the only thing that matters at this altitude:** a reader
 who checks one claim and finds it holds has a reason to believe the next
 one.
-
-<br>
-<br>
-
-## What is not verified
-
-**This page describes a standard that is applied unevenly across the corpus
-behind it.** The pages published here were written to it. Older material in
-the repository predates it.
-
-<br>
-
-**The four-phase test is a filter, not a method.** It rejects weak evidence.
-It does not tell you whether a good-looking system will work in your
-environment, and nothing here does.
-
-<br>
-
-**The confidence labels are this repository's own convention.** No external
-body defines them and other people use the same words differently.
 
 <br>
 <br>

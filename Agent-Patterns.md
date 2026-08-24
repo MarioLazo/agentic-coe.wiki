@@ -2,10 +2,6 @@
 
 *Eight shapes. Most of what you are asked to build is one of them.*
 
-> **Last reviewed 2026-08. Confidence: medium-high.** The eight patterns
-> come from practice and are in current use. The default risk tiers per
-> pattern are a starting position, not a measurement.
-
 <br>
 
 ---
@@ -235,29 +231,6 @@ word.
 **Not a capability list.** Classification, reasoning and research are things
 an agent does. They are not shapes an agent is. If the card wants to record
 them, they want their own field.
-
-<br>
-<br>
-
-## What is not verified
-
-**The eight names and their definitions come from practice, not from a
-measured study.** They are a working taxonomy that held up across a large
-body of reviewed deployments. They are not the only defensible cut and the
-boundary between F and A is genuinely blurry.
-
-**The tier defaults in the table are starting points, not rulings.** A
-retrieval agent over a regulated corpus is not tier 1. The default is what
-to argue against, not what to accept.
-
-**The claim that most requests fit three patterns is not measured here.** It
-is a reported observation from the source material, and the underlying
-counts are not published. Treat it as a reason to check your own portfolio,
-not as a benchmark.
-
-**The reconciliation against the current Agent Card is unresolved.** The
-card ships seven values and three of these eight are not among them. Until
-that is settled, a card and this page will disagree.
 
 <br>
 <br>

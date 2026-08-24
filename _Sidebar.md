@@ -36,6 +36,7 @@
 - [What Is Published](Published-Tools)
 - [Glossary](Glossary)
 - [The Evidence Standard](The-Evidence-Standard)
+- [What Is Not Verified](What-Is-Not-Verified)
 - [Reading List](Reading-List)
 
 ---
@@ -51,4 +52,4 @@
 - [Part 2: The 3pm Test](https://github.com/MarioLazo/agent-reliability)
 
 ---
-<sub>Pages carry a last-reviewed date and a confidence score.</sub>
+<sub>Reviewed 2026-08.</sub>

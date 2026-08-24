@@ -2,10 +2,6 @@
 
 *Time saved is not value realised.*
 
-> **Last reviewed 2026-08. Confidence: medium.** The tiers and the unit
-> economics are in current use. The opening scene is a composite and every
-> illustrative percentage has been removed.
-
 <br>
 
 ---
@@ -185,33 +181,6 @@ or resisted.
 
 **A programme that cannot say where the hours went has not finished
 measuring.**
-
-<br>
-<br>
-
-## What is not verified
-
-**Every percentage in the source material for this page is illustrative**
-and has been removed rather than reproduced. Any number a reader needs has
-to come from their own baseline.
-
-**The three tiers are a framing, not a measurement standard.** No accounting
-body recognises them. Their value is that they force a programme to say
-which kind of claim it is making before it makes one.
-
-**The conservative modelling rule is a heuristic.** The specific discounts
-in the source are judgement, not derivation. What is defensible is the
-direction and the reason for it.
-
-**The opening scene is a composite** and is labelled as one.
-
-**The claim that tier 3 value is systematically under-instrumented is an
-observation from practice**, not a measured finding. It is offered as
-something to check rather than something to accept.
-
-**Verified against payroll is doing a lot of work in the month six row** and
-it is the step most often skipped. Nothing on this page establishes how
-often it is skipped.
 
 <br>
 <br>

@@ -3,10 +3,6 @@
 *Your agent can improve without anyone deploying anything. Your change
 control cannot see that.*
 
-> **Last reviewed 2026-08. Confidence: medium.** The taxonomy is borrowed
-> and cited. The gate questions and card requirements are original to this
-> repository and are untested.
-
 <br>
 
 > Jiang, P., Lin, J., Shi, Z., et al. (2025). *Adaptation of Agentic AI.*
@@ -207,30 +203,6 @@ them pinned.** Pin the model or pin the tool, and change one at a time.
 >
 > That is the gap. Adding a *what adapts, and on what signal* line to the
 > card closes it.
-
-<br>
-<br>
-
-## What is not verified
-
-**The taxonomy is borrowed and the gate questions are not.** The four
-categories are the paper's contribution, restated. Everything in the
-gate-question section is this repo's reading of what they imply
-operationally, and the paper does not endorse it.
-
-<br>
-
-**The paper does not solve evaluation of adaptive systems.** It names
-standardised evaluation as open work rather than answering it. Borrowing a
-taxonomy is fair; implying it arrives with an evaluation method it does not
-have would not be. **If you are looking for how to test an adaptive agent,
-this page does not have it either, and neither does the source.**
-
-<br>
-
-**No claim here is measured.** This is a governance argument built on
-someone else's classification. It earns its place by making a question
-askable, not by having been tested.
 
 <br>
 <br>

@@ -3,10 +3,6 @@
 *Three roles. None of them is "prompt engineer", and the one everybody hires
 last is the one that decides whether any of it gets used.*
 
-> **Last reviewed 2026-08. Confidence: medium.** The three roles are a
-> design recommendation. The staffing ratios are the shape of one source's
-> table and are a hypothesis to check against your own volume.
-
 <br>
 
 ---
@@ -230,35 +226,6 @@ because a hiring forecast is changed in advance or not at all.
 
 **Training someone to use AI takes half an hour. Training someone to
 supervise it is a practice**, and it is the thing the enablement row funds.
-
-<br>
-<br>
-
-## What is not verified
-
-**The three roles are a design, not a study.** They are drawn from what has
-worked and they are stated as a recommendation. No claim is made that a team
-without one of them fails at a measurable rate.
-
-<br>
-
-**The staffing ratios are the shape of one source's table.** The four-to-one
-engineer-to-architect ratio held across all four maturity levels in that
-table, which is suggestive and is not evidence. Treat it as a starting
-hypothesis to check against your own volume.
-
-<br>
-
-**The enablement-starts-at-zero observation is this page's reading**, not a
-claim the source makes. The source states the number without comment. The
-argument that it is backwards is ours and it rests on the adoption argument
-on another page rather than on data.
-
-<br>
-
-**The four responses come from a chapter that illustrated them with a named
-company.** The example is dropped; the four responses are general and
-survive without it.
 
 <br>
 <br>

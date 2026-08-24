@@ -17,18 +17,13 @@ Five files in `tools/` and two of the seven in `cheatsheets/`.
 <br>
 
 The other five cheatsheets are real and usable, and they are **retrieval
-material rather than governance instruments**: they belong to the Grounding
-layer, they are indexed from the docs, and they are not counted here. The
-difference is what the artifact is for, not how finished it is.
+material rather than governance instruments**. They belong to the Grounding
+layer and are indexed from the docs.
 
 <br>
 
 **The rule is the same either way: published means finished and
 field-tested.**
-
-> **Last reviewed 2026-08. Confidence: high.** This page describes artifacts
-> you can open and read. The curation judgement about what counts as a tool
-> is stated rather than assumed.
 
 <br>
 <br>
@@ -173,7 +168,7 @@ Never as placeholders, and never as a roadmap item with a checkbox.
 
 <br>
 
-If something is thin, the page says so and carries a confidence score.
+If something is thin, [the page says so](What-Is-Not-Verified).
 
 <br>
 <br>

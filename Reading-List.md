@@ -2,10 +2,6 @@
 
 *What is worth reading, checked rather than remembered.*
 
-> **Last reviewed 2026-08. Confidence: high on the links**, every one of
-> which was checked with a live request on 2026-08-24, and **not a claim
-> about the content behind them**.
-
 <br>
 
 ---
@@ -147,27 +143,6 @@ recommending the wrong thing.
 **The `resources/` files themselves have not been edited.** Fixing them is a
 change to the public repo and needs a separate pass and your yes. This page
 is what a reader should be given in the meantime.
-
-<br>
-<br>
-
-## What is not verified
-
-**"Resolves" means the server answered, not that the content is still what
-the link description says.** An HTTP 200 on a moved-and-redirected page is a
-weaker signal than it looks, and this check does not distinguish them.
-
-<br>
-
-**The bot-blocked entries were confirmed to exist, not read.** A 403 to an
-automated request is not evidence of anything except that the site blocks
-automated requests.
-
-<br>
-
-**This list is deliberately short.** The four `resources/` files hold
-roughly a hundred more working links. Most are fine and none of them earned
-a place on a curated page by working.
 
 <br>
 <br>

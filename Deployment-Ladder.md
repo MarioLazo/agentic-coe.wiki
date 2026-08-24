@@ -2,10 +2,6 @@
 
 *The single most dangerous word in enterprise AI is "deploy."*
 
-> **Last reviewed 2026-08. Confidence: high** for the five rungs, which are
-> in current use. All exit thresholds are deliberately unstated because they
-> depend on volume and risk tier.
-
 <br>
 
 ---
@@ -137,27 +133,6 @@ afterwards, it is a description of what happened.
 
 **Rollback is tested, not documented.** A tested rollback is a control. A
 documented one is a plan you will execute for the first time under pressure.
-
-<br>
-<br>
-
-## What is not verified
-
-**The five rungs are a design, not a measured intervention.** They are
-recommended, and no claim is made that programmes using them fail at a lower
-rate.
-
-<br>
-
-**Every threshold is deliberately unstated.** The source gives specific
-accuracy bands, durations and canary percentages. They depend on volume,
-risk tier and how costly a wrong output is, and a threshold borrowed from
-another organisation's numbers has no authority behind it.
-
-<br>
-
-**The two examples are constructed to show the pattern**, not drawn from
-named engagements.
 
 <br>
 <br>

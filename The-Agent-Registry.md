@@ -2,10 +2,6 @@
 
 *Before you build a single agent, build the list of them.*
 
-> **Last reviewed 2026-08. Confidence: high.** The field list and the
-> API-key rule are concrete and checkable. The rule assumes a gateway
-> exists, and the page says what happens when it does not.
-
 <br>
 
 ---
@@ -147,28 +143,6 @@ other agents look like this one. The registry answers it in seconds.
 **A retirement path.** Agents that nobody uses keep costing money and
 holding credentials. **Status: retired** is a field that only exists if
 something made you look.
-
-<br>
-<br>
-
-## What is not verified
-
-**The field list is a minimum, not a standard.** It is drawn from working
-practice and no claim is made that it is complete, or that organisations
-using it have measurably fewer incidents.
-
-<br>
-
-**The API-key enforcement rule assumes a gateway exists.** In an environment
-where teams can call model providers directly with their own credentials,
-the registry is advisory and will decay. **Say so out loud rather than
-pretending the rule holds.**
-
-<br>
-
-**The amnesty approach is a design, not a study.** It is reported to work
-and it is the kind of claim that would need a before-and-after count to
-establish.
 
 <br>
 <br>

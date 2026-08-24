@@ -2,10 +2,6 @@
 
 *Nothing else here addresses the automation you already have.*
 
-> **Last reviewed 2026-08. Confidence: medium-high.** The triggers are
-> testable against your own estate today. The thresholds inside them are
-> calibratable and the pattern preference order is this page's argument.
-
 <br>
 
 ---
@@ -172,32 +168,6 @@ checklist exists because the failure is always the undocumented dependency.
 
 **The last item is the one that gets cut for tidiness and is the cheapest
 insurance on the list.** A deleted bot is a rollback you cannot perform.
-
-<br>
-<br>
-
-## What is not verified
-
-**The three-category split is a triage tool, not a taxonomy.** Plenty of
-real bots sit between workhorse and zombie, and the point of the exercise is
-forcing a decision rather than achieving a correct classification.
-
-<br>
-
-**The thresholds in the triggers are the source's and they are
-calibratable.** The forty-percent maintenance ratio and the one-fifth
-exception rate are starting points. The direction of travel matters more
-than the crossing point.
-
-<br>
-
-**The four patterns are a design.** No claim is made about their relative
-success rates, and the preference ordering above is this page's argument
-rather than a measured finding.
-
-<br>
-
-**All examples are constructed.**
 
 <br>
 <br>

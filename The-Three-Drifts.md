@@ -2,10 +2,6 @@
 
 *Software crashes loudly. Agents fail silently.*
 
-> **Last reviewed 2026-08. Confidence: medium-high.** The three drifts and
-> the morning routine are in current use. The fleet-level extension is this
-> page's own reconciliation.
-
 <br>
 
 ---
@@ -104,9 +100,8 @@ on the day it would have mattered.
 
 <br>
 
-<sub>The source documents give this ritual at two different clock times. The
-clock is not the framework: what matters is that it runs before the working
-day, every day, and that the sequence is tests, then drift, then
+<sub>The clock is not the framework. What matters is that it runs before the
+working day, every day, and that the sequence is tests, then drift, then
 humans.</sub>
 
 <br>
@@ -258,40 +253,6 @@ behavioural drift and it is invisible from inside any single agent.
 **Three per agent, five across the fleet.** Keep the three as the daily
 ritual: it is the version that survives being done every morning, and a
 check nobody performs catches nothing.
-
-<br>
-<br>
-
-## What is not verified
-
-**The framework names three drifts, and the source's own primary case study
-monitors four dimensions** (goal, context, model, collaboration). Model and
-Data appear in both. The reconciliation offered above, three per agent and
-the extra dimensions at fleet level, is this page's reading, not a statement
-made by the source.
-
-<br>
-
-**The headline outcome figure attached to this ritual has been dropped.** It
-belongs to a named company through a citation that does not resolve. The
-ritual is a better argument than the number was.
-
-<br>
-
-**The scorecard thresholds are policy, not findings.** The source states
-starting values. They are omitted here deliberately.
-
-<br>
-
-**The example is reported, and it is anonymised.** It is included for the
-mechanism, which is that a rate monitor caught what an accuracy monitor
-could not, and not as an outcome claim.
-
-<br>
-
-**The four monitoring layers are a structure, not a measurement.** They are
-useful because they make the second, third and fourth layers impossible to
-forget, not because the boundaries between them are precise.
 
 <br>
 <br>

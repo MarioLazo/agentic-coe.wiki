@@ -2,10 +2,6 @@
 
 *Not for the reason anyone budgets for.*
 
-> **Last reviewed 2026-08. Confidence: high.** Five failures observed
-> repeatedly across engagements. The ordering is causal in argument, not
-> measured.
-
 <br>
 
 ---

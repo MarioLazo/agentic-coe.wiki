@@ -31,14 +31,6 @@ other way round.</sub>
 
 <br>
 
-**The page used to open by claiming nine frameworks.** It now names more
-than nine, because five of them finally have definitions and two more were
-always being used without being listed. **The count is retired rather than
-corrected**: a number in a subtitle goes stale every time the work grows,
-and this one already had.
-
-<br>
-
 **Every name in that table resolves.** That is a deliberate rule for this
 page: a spine that names a framework and does not define it is an index of
 things you are expected to already know, which is the opposite of the job.
@@ -77,10 +69,6 @@ but Wrong**: high operational confidence in a system solving the wrong
 problem.
 
 *Presented at the Toronto Machine Learning Summit.*
-
-> **Last reviewed 2026-08. Confidence: high for the definitions**, which are
-> in current use and shipped in the tools. The relationships drawn between
-> frameworks are the author's own reading.
 
 <br>
 <br>
@@ -187,27 +175,6 @@ also has five levels and it is a different question again: not what the AI
 does and not what the human does, but what *kind of system* this is and what
 governance that kind requires. The levels are numbered and the modes are
 not, which is deliberate.
-
-<br>
-<br>
-
-## What is not verified
-
-**The definitions are in current use. The relationships between them are
-this page's own reading.** Which framework belongs at which stage, and how
-the companions relate to the spine, is an argument rather than a finding.
-
-<br>
-
-**The four risk tiers are read off two shipped tools**, so they are
-checkable. The governance question attached to each tier is a
-recommendation.
-
-<br>
-
-**The framework count was retired rather than corrected.** If a later page
-adds a framework and this table is not updated, that is a drift, and this
-page is where it will show.
 
 <br>
 <br>

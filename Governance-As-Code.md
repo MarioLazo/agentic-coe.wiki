@@ -2,10 +2,6 @@
 
 *A policy document has never stopped an agent. A checked gate has.*
 
-> **Last reviewed 2026-08. Confidence: medium-high.** The three-layer stack
-> and four pillars are designs in current use. No claim is made that
-> programmes adopting them fail less often at a measured rate.
-
 <br>
 
 ---
@@ -201,34 +197,6 @@ Teams that go off-road own their own risk, explicitly and in writing.
 only says no gets routed around. One that offers a faster path for the
 compliant route gets adopted, and the exceptions become visible rather than
 hidden.
-
-<br>
-<br>
-
-## What is not verified
-
-**The three-layer stack and the four pillars are designs, not measured
-interventions.** They are stated as recommendations. No claim is made that
-programmes adopting them fail less often at a measured rate.
-
-<br>
-
-**The specific thresholds in the source material are illustrative and are
-omitted here.** Error-rate limits, cost-variance triggers and accuracy-drop
-percentages all depend on volume and risk tier. Set them locally, write them
-down before the agent runs, and treat a change to one as a change to the
-governance.
-
-<br>
-
-**The regulator framing in the source is a composite** and is treated as
-one.
-
-<br>
-
-**The seven-versus-ten gate discrepancy is unresolved as to which is
-better.** This page rules that the shipped artifact wins, which is a rule
-about authority rather than a finding about gate design.
 
 <br>
 <br>

@@ -2,11 +2,6 @@
 
 *The technology is ready. The organisation usually is not.*
 
-> **Last reviewed 2026-08. Confidence: low to medium, and deliberately so.**
-> This is the most experience-driven and least checkable page here. Research
-> figures in the source carry citations that do not resolve and are stated
-> as direction, not numbers.
-
 <br>
 
 ---
@@ -280,34 +275,6 @@ the more common one.
 **Most of the anxiety comes from uncertainty and from not being involved in
 the decision**, which are both things a programme can actually address.
 Neither is fixed by reassurance.
-
-<br>
-<br>
-
-## What is not verified
-
-**The research figures in the source carry citations that do not resolve.**
-The monitoring prevalence, the share of pilots stalled by middle management,
-and the anxiety percentages are all stated here as direction rather than as
-numbers, deliberately. **The direction is consistent across the material;
-the figures should not be quoted.**
-
-<br>
-
-**The mandate case is described from press coverage** and the organisations
-are not named. It is included for the mechanism, not as an outcome claim.
-
-<br>
-
-**The middle-manager argument is an interpretation.** That resistance
-concentrates there is widely reported; the explanation offered here, that
-their power derives from navigating the complexity agents reduce, is a
-reading rather than a finding.
-
-<br>
-
-**Nothing on this page is measured.** It is the most experience-driven page
-in this wiki and it should be read as informed argument.
 
 <br>
 <br>

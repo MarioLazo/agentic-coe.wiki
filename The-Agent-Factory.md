@@ -2,10 +2,6 @@
 
 *A governance committee produces rules. A factory produces agents.*
 
-> **Last reviewed 2026-08. Confidence: medium-high.** The operating model is
-> drawn from repeated delivery. The maturity levels are a working model, not
-> a validated instrument.
-
 <br>
 
 ---
@@ -207,32 +203,6 @@ One rule holds the whole thing up.
 
 **No steering meeting without a decision made and recorded. If there is
 nothing to decide, cancel it and give the time back.**
-
-<br>
-<br>
-
-## What is not verified
-
-**The four maturity levels are a working model, not a validated
-instrument.** They were built from reviewed programmes rather than from a
-survey with a sample. They are useful for placing an organisation in
-conversation and they are not a score.
-
-**The time bands are reported, not measured.** They come from programmes
-describing their own history, which is the least reliable form of evidence
-there is. Treat them as an order of magnitude.
-
-**The three-pillar split is an organising claim.** Plenty of working
-functions distribute the same responsibilities differently. What is
-defensible is the failure-mode argument: remove any one of the three and the
-named failure follows.
-
-**The opening story is a composite** and is labelled as one. No organisation
-matching that description is being referred to.
-
-**The staffing ratios are shapes, not benchmarks.** They vary with how much
-platform already exists, and an organisation with a mature data function
-needs a materially different mix.
 
 <br>
 <br>

@@ -2,10 +2,6 @@
 
 *Not the theoretical start. The Monday morning start.*
 
-> **Last reviewed 2026-08. Confidence: medium.** The sequence is ordered by
-> dependency rather than by calendar. The language-shift table is a
-> communication design that has not been tested here.
-
 <br>
 
 ---
@@ -226,31 +222,6 @@ action pathway.*
 occupants are almost always the projects an executive is personally attached
 to, which is why the quadrant needs to exist on paper before the
 conversation happens.
-
-<br>
-<br>
-
-## What is not verified
-
-**Ninety days is a structure, not a finding.** The sequence is ordered by
-dependency: you cannot score candidates before you have walked the floor,
-and you cannot build before data access is confirmed. The calendar is a
-container for that ordering.
-
-<br>
-
-**The eight-week build limit is a heuristic** used as a scope test rather
-than a schedule. No claim is made that projects exceeding it fail.
-
-<br>
-
-**The language-shift table is a communication design.** It is reported to
-change how announcements land. It has not been tested here.
-
-<br>
-
-**All quadrant examples are constructed.** They illustrate the placement
-logic and are not drawn from engagements.
 
 <br>
 <br>

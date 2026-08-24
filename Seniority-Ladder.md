@@ -3,10 +3,6 @@
 *Not what the agent is called. What kind of agent it is, and what governance
 that kind actually requires.*
 
-> **Last reviewed 2026-08. Confidence: high.** Canonical in the practice and
-> used in client assessment since before this wiki existed. The promotion
-> criteria are policy, not findings.
-
 <br>
 
 ---
@@ -280,35 +276,6 @@ orchestration.
 
 **The rule:** in any governance, assessment or client artifact, **level N
 means this page**. Teaching rungs appear by name, with the mapping visible.
-
-<br>
-<br>
-
-## What is not verified
-
-**The five levels are a synthesis from deployment work, not a survey.** They
-have held up across assessments and they are stated at high confidence, but
-the boundaries are judgements about where governance changes, not measured
-discontinuities.
-
-<br>
-
-**The promotion criteria are policy, not findings.** The bands above are a
-design for how to earn a level. The specific durations and error rates in
-the source documents are context-dependent and are deliberately not
-reproduced as numbers here.
-
-<br>
-
-**The direction is a ruling, not a consensus.** The opposite convention
-exists in credible sources. This page states which one it uses, and why, so
-that a reader who meets the other one knows what happened.
-
-<br>
-
-**The claim that most level 5 self-assessments are misclassifications is an
-observation from assessment work**, not a measurement. It is the kind of
-claim that would need a sample and a rubric to establish properly.
 
 <br>
 <br>

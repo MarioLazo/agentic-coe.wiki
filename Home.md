@@ -3,10 +3,6 @@
 *The operating model, governance, and quality gates that move agents from
 pilots to production.*
 
-> **Last reviewed 2026-08. Confidence: high.** Every claim here is either a
-> link to a shipped artifact or a statement about this repository, both of
-> which you can check.
-
 <br>
 
 ---
@@ -196,9 +192,10 @@ thinner, and the pages say which.
 
 <br>
 
-Pages carry a last-reviewed date and a confidence score.
+Where a page is thin, it says so.
 
-*Trust them accordingly.*
+*[How the evidence here is judged →](The-Evidence-Standard)* ·
+*[What is not verified →](What-Is-Not-Verified)*
 
 <br>
 <br>
