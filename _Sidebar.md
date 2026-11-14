@@ -54,3 +54,7 @@
 
 ---
 <sub>Reviewed 2026-08.</sub>
+
+**Maintenance**
+- [Status and navigation](Wiki-Status-and-Navigation)
+- [Metadata audit](Wiki-Metadata-Audit)
